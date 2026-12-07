@@ -1,0 +1,10 @@
+{
+  "name": "Afghan Pharma Market",
+  "short_name": "Afghan Pharma",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f8f6",
+  "theme_color": "#087f5b",
+  "description": "Afghanistan's Online Medicine Wholesale Marketplace",
+  "icons": []
+}

@@ -1,0 +1,47 @@
+AFGHAN PHARMA MARKET — د بشپړې نسخې د جوړولو کڅوړه
+
+دا کڅوړه د ملي آنلاین عمده بازار د MVP (لومړنۍ عملي نسخې) بنسټ دی.
+
+فایلونه:
+- index.html: د بازار، ټوکرۍ، فرمایش او مدیریت مخونه.
+- manifest.webmanifest: د موبایل PWA معلومات.
+- sw.js: د ابتدایي offline cache خدمت.
+- supabase-schema.sql: د څو کاروونکو ډیټابېس او امنیتي پالیسۍ لپاره SQL.
+- SETUP-PS.txt: د نصبولو او راتلونکو ګامونو لارښود.
+
+اوس څه کار کوي؟
+- په محلي ډیمو حالت کې د محصولاتو کتنه، لټون، فلټر او د عمده نرخ ښودل.
+- د ټوکرۍ او فرمایش غوښتنې جوړول.
+- د واتساپ له لارې د فرمایش متن شریکول.
+- د محصولاتو محلي ثبت/حذف او د فرمایشونو CSV صادرول.
+- پښتو، دري، انګلیسي UI او ابتدایي offline cache.
+
+مهم: اوسنی index.html لا هم DEMO MODE دی. حساب جوړول/ننوتل او د ټولو کاروونکو ترمنځ آنلاین همغږي د Supabase له تنظیم پرته فعال نه دي. دا کڅوړه د live production service ادعا نه کوي.
+
+د Supabase د فعالولو بنسټ:
+1. په supabase.com کې project جوړ کړئ.
+2. SQL Editor ته لاړ شئ او supabase-schema.sql بشپړ اجرا کړئ.
+3. Authentication > Providers کې Email فعال کړئ.
+4. لومړی خپل مدیر حساب د Auth له لارې جوړ کړئ.
+5. د SQL په پای کې د admin account د role بدلولو نمونه د خپل دقیق ایمیل سره اجرا کړئ.
+6. د index.html لپاره به Supabase URL او anon key او د auth/data operations کوډ ورزیاتول اړین وي. anon key د RLS له پالیسۍ سره کارول کېږي؛ service_role key هېڅکله په ویب‌پاڼه کې مه ږدئ.
+7. د حقیقي عامه کارونې مخکې د پالیسۍ او کوډ امنیتي بیاکتنه وکړئ.
+
+د GitHub/Netlify خپرول:
+- ZIP خلاص کړئ.
+- فایلونه د GitHub repository root ته Upload files کړئ.
+- Commit changes وکړئ.
+- Netlify کې له GitHub repository څخه deploy کړئ، یا د Netlify Drop له لارې static files خپاره کړئ.
+- د HTTPS له لارې پرانیستل یې د PWA نصب لپاره اړین دي.
+
+د حقیقي کاروبار لپاره لا پاتې مهم کارونه:
+- Supabase Auth او database له UI سره وصلول.
+- د مدیر/پلورونکي رول او د درملتون د حساب approval workflow.
+- د فرمایش قیمت او موجودي په server-side transaction کې تاییدول؛ د مشتری له براوزر څخه راغلی قیمت باوري مه ګڼئ.
+- د stock reservation، invoice، payment reconciliation او delivery status.
+- د درملو د ثبت/جواز، سرچینې، batch/lot، expiry، recall او temperature-sensitive storage تعقیب.
+- د privacy policy، terms، support contact او backup.
+- د افغانستان د نافذه مقرراتو او د اړوندو ادارو د جوازونو کتنه.
+
+د خوندیتوب یادونه:
+دا سیستم د درملو د کیفیت، اصالت، مناسب استعمال یا قانوني جواز تصدیق نه کوي. نسخه‌يي او محدود درمل باید یوازې د نافذه قوانینو او مسلکي شرایطو له مخې عرضه شي. د نمونې محصولات د حقیقي پلور لپاره نه دي.
